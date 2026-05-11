@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Xevious-like Shooter Prototype</title>
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #0a0f1a;
+        display: grid;
+        place-items: center;
+        min-height: 100vh;
+      }
+
+      .wrap {
+        text-align: center;
+      }
+
+      h1 {
+        margin: 0 0 10px;
+        font-size: 18px;
+      }
+
+      p {
+        margin: 0 0 12px;
+        color: #c2cee0;
+        font-size: 13px;
+      }
+
+      canvas {
+        border: 1px solid #2f415c;
+        background: #050a14;
+        image-rendering: pixelated;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>Xevious-like Shooter (Prototype)</h1>
+      <p>Move: Arrow Keys / Air Shot: Z / Blaster: X / Restart: R / Pick OPTION for 2-lane form</p>
+      <canvas id="game" width="480" height="640"></canvas>
+    </div>
+    <script src="./game.js"></script>
+  </body>
+</html>
